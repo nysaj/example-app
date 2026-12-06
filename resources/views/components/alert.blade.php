@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-y-2">
+    <div {{ $attributes->merge([
+        'class' => 'text-white text-secondary-foreground rounded-lg p-4 ' . $bg
+        ])}} role={{ $role }} tabindex="-1" aria-labelledby="hs-solid-color-dark-label">
+      @isset($title)
+        <span id="hs-solid-color-dark-label" class="font-bold">{{ $title }}</span>    
+      @endisset
+      
+      {{ $slot }}
+    </div>
+</div>
